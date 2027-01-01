@@ -2,6 +2,7 @@
 
 <<info
 This shell script will take period backups 
+which is easy to restore the files and there data
 eg.
 ./backup.sh <source> <dest>
 src /home/ubuntu/script
